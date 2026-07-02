@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Candice's Creations | Custom Gifts, Shirts & Tumblers</title>
+  <meta name="description" content="Custom t-shirts, tumblers, koozies, car coasters, bags, and personalized gifts made just for you by Candice's Creations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">CC</span><span>Candice's Creations</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a>
+      <a href="#custom">Custom Orders</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" id="openCart" aria-label="Open cart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Custom made just for you</p>
+        <h1>Personalized shirts, tumblers, koozies, car coasters & more.</h1>
+        <p class="lead">Bring your vision to life with boutique-style custom gifts for birthdays, teams, events, businesses, holidays, and everyday fun.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#shop">Shop Products</a>
+          <a class="btn ghost" href="#custom">Request a Custom Order</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Handmade feel</span><span>✓ Custom designs</span><span>✓ Local small business</span>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="assets/candices-creations-flyer.png" alt="Candice's Creations custom business flyer" />
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Product categories">
+      <a href="#shop" data-filter="T-Shirts">T-Shirts</a>
+      <a href="#shop" data-filter="Tumblers">Tumblers</a>
+      <a href="#shop" data-filter="Koozies">Koozies</a>
+      <a href="#shop" data-filter="Car Coasters">Car Coasters</a>
+      <a href="#shop" data-filter="Bags">Bags</a>
+      <a href="#custom" data-filter="Custom Gifts">Custom Gifts</a>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Etsy-style storefront</p>
+          <h2>Featured Products</h2>
+          <p>Add products to your order, then send your details through the online order form.</p>
+        </div>
+        <div class="filters" role="list" aria-label="Shop filters">
+          <button class="filter active" data-filter="All">All</button>
+          <button class="filter" data-filter="T-Shirts">T-Shirts</button>
+          <button class="filter" data-filter="Tumblers">Tumblers</button>
+          <button class="filter" data-filter="Koozies">Koozies</button>
+          <button class="filter" data-filter="Car Coasters">Car Coasters</button>
+          <button class="filter" data-filter="Bags">Bags</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="banner">
+      <div>
+        <p class="eyebrow">Need something unique?</p>
+        <h2>Your vision. Our creation.</h2>
+        <p>Tell me the item, color, size, design idea, wording, and date needed. I will follow up to confirm price and details.</p>
+      </div>
+      <a class="btn primary" href="#custom">Start Custom Request</a>
+    </section>
+
+    <section class="section split" id="custom">
+      <div>
+        <p class="eyebrow">Order online</p>
+        <h2>Place an Order</h2>
+        <p>Use this form to send your cart and custom details directly to Candice's Creations. You can edit prices, products, and contact details inside the website files.</p>
+        <ul class="checklist">
+          <li>Choose individual products from the shop.</li>
+          <li>Add personalization, colors, sizes, or special notes.</li>
+          <li>Submit your order request by email for confirmation.</li>
+        </ul>
+      </div>
+      <form class="order-form" id="orderForm">
+        <label>Full Name<input required name="name" placeholder="Your name" /></label>
+        <label>Email<input required type="email" name="email" placeholder="you@example.com" /></label>
+        <label>Phone<input name="phone" placeholder="(618) 923-4683" /></label>
+        <label>Needed By<input type="date" name="neededBy" /></label>
+        <label>Custom Details<textarea name="details" rows="5" placeholder="Item, color, size, wording, design idea, quantity, etc."></textarea></label>
+        <button class="btn primary full" type="submit">Send Order Request</button>
+        <p class="fineprint">This opens your email app with the order details. To accept payments online, connect PayPal, Square, Stripe, or Shopify checkout.</p>
+      </form>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="section-head compact"><div><p class="eyebrow">Happy customers</p><h2>Why Customers Love Us</h2></div></div>
+      <div class="review-grid">
+        <blockquote>“Beautiful custom work and so easy to order.”<span>— Local Customer</span></blockquote>
+        <blockquote>“Perfect gifts for birthdays and family events.”<span>— Gift Buyer</span></blockquote>
+        <blockquote>“Great quality and made exactly how I pictured.”<span>— Custom Order</span></blockquote>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Ready to create something special?</h2>
+      <p>Call or text <a href="tel:+16189234683">(618) 923-4683</a> or send an online order request above.</p>
+      <div class="socials">
+        <a href="tel:+16189234683">Call Now</a>
+        <a href="mailto:candicescreations@example.com">Email Candice</a>
+        <a href="#shop">Browse Products</a>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+    <div class="cart-header"><h3>Your Order</h3><button id="closeCart" aria-label="Close cart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-total"><span>Estimated Total</span><strong id="cartTotal">$0.00</strong></div>
+    <a class="btn primary full" href="#custom" id="checkoutBtn">Continue to Order Form</a>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <footer>
+    <p>© <span id="year"></span> Candice's Creations. Custom made just for you.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
